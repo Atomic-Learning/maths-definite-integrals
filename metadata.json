@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Definite Integrals",
+    "slug": "maths-definite-integrals",
+    "description": "Introduces the concept of a definite integral as the area under a function between two points",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 3,
     "prerequisites": [
-        "",
-        ""
+        "maths-function-notation"
     ],
     "related": [
-        "",
-        ""
+        "maths-indefinite-integrals"
     ]
 }
