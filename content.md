@@ -1,12 +1,12 @@
 # Definite Integrals
 
-A definite integral represents the area under a curve between two specific points on the x-axis. It is written as:
+A definite integral represents the area under a function between two specific points on the x-axis. It is written as:
 
 $$
 \int_{a}^{b} f(x) \text{d}x
 $$
 
-where $a$ and $b$ are the limits of integration, and $f(x)$ is the function being integrated. The $x$ in the differential $\text{d}x$ indicates the variable over which the integration is performed.
+where $a$ and $b$ are the limits of integration, and $f(x)$ is the function being integrated. The variable following the character $\text{d}$ indicates the variable over which the integration is performed ($x$ in this case).
 
 ## Example
 
@@ -14,7 +14,7 @@ In the example below, $f(x) = 2x$ and we want to find the area under the curve f
 
 $$
 \int_{0}^{3} 2x \text{d}x
-\$$
+$$
 
 ![A plot of the function $f(x)=2x$ with the area under the curve from $x=0$ to $x=3$ shaded, forming a right-angled triangle with a base length of 3 and height of 6](resources/integration_2x.png)
 
