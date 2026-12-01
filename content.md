@@ -1,6 +1,6 @@
 # Definite Integrals
 
-A definite integral represents the area under a function between two specific points on the x-axis. It is written as:
+A definite integral represents the area under a function (and above the x-axis) between two specific points on the x-axis. It is written as:
 
 $$
 \int_{a}^{b} f(x) \text{d}x
