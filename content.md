@@ -8,7 +8,7 @@ $$
 
 where $a$ and $b$ are the limits of integration, and $f(x)$ is the function being integrated. The variable following the character $\text{d}$ indicates the variable over which the integration is performed ($x$ in this case).
 
-## Example
+# Example
 
 In the example below, $f(x) = 2x$ and we want to find the area under the curve from $x = 0$ to $x = 3$. This can be written as:
 
@@ -23,3 +23,7 @@ In the example above, we can calculate the area directly as it is a right-angled
 $$
 \frac{1}{2} \times 3 \times 6 = 9
 $$
+
+# Calculation
+
+In many cases the definite integral of a function can be calculated analytically. In other cases it may be necessary or convenient to be approximate it using numerical methods.
